@@ -9,8 +9,16 @@
   ],
   "routes": [
     {
+      "src": "/asset/(.*)",
+      "dest": "/asset/$1"
+    },
+    {
+      "src": "/imgup/(.*)",
+      "dest": "/imgup/$1"
+    },
+    {
       "src": "/(.*)",
-      "dest": "/$1"
+      "dest": "/index.html"
     }
   ]
 }
