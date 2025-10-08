@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+    <title>
+        자이언트SK
+    </title>    
+    <meta name="title" content="자이언트SK" />
+    <meta name="description" content="We care for the future Healthcare Earthcare. 환경을 생각하는 화학ㆍ생명을 지켜가는 과학ㆍ행복을 열어가는 기업" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.skchemicals.com/" />
+    <meta property="og:title" content="자이언트SK" />
+    <meta property="og:description" content="We care for the future Healthcare Earthcare. 환경을 생각하는 화학ㆍ생명을 지켜가는 과학ㆍ행복을 열어가는 기업" />
+    <meta property="og:image" content="/asset/images/common/header-logo.png" />
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="" />
+    <meta property="twitter:title" content="자이언트SK" />
+    <meta property="twitter:description" content="We care for the future Healthcare Earthcare. 환경을 생각하는 화학ㆍ생명을 지켜가는 과학ㆍ행복을 열어가는 기업" />
+    <meta property="twitter:image" content="/asset/images/common/header-logo.png" />
+    <meta name="naver-site-verification" content="6d79381f5630c064c29e10d2aaa4c14e5ef7c8f0" />
+    <meta name="google-site-verification" content="UTORs_p9mJBfDpS6u2_TD46_5oYMttqQ5JLnh6wL64I" />
+    <link rel="shortcut icon" type="image/png" href="/asset/images/favicon_32x32.png" sizes="32x32" />
+    <link rel="shortcut icon" type="image/png" href="/asset/images/favicon_16x16.png" sizes="16x16" />
+    <link rel="shortcut icon" type="image/png" href="/asset/images/favicon_128x128.png" sizes="128x128" />
+    <link rel="stylesheet" href="asset/css/common.css" />
+    <link rel="stylesheet" href="asset/css/default.css" />
+    <link rel="stylesheet" href="asset/css/slick.css" />
+    <link rel="stylesheet" href="asset/css/aos.css" />
+    <link rel="stylesheet" href="asset/css/sub_common.css" />
+    <link rel="stylesheet" href="asset/css/sub_style.css" />
+    <!--회사소개-->
+
+    <link rel="stylesheet" href="asset/css/sub_style02.css" />
+    <!--윤리경영_투자정보-->
+    <link rel="stylesheet" href="asset/css/sub_style03.css" />
+    <!--PR센터, 고객지원 css-->
+    <link rel="stylesheet" href="asset/css/GC_LS_main.css" />
+    <!--GC_메인-->
+    <link rel="stylesheet" href="asset/css/GC_industry.css" />
+    <!--GC_Industry-->
+    <link rel="stylesheet" href="asset/css/ls.css" />
+    <!--ls-->
+    <link rel="stylesheet" href="asset/css/gc.css" />
+    <!--gc-->
+    <!--
+    <link href="https://fonts.googleapis.com/css?family=Noto+Sans+KR&amp;display=swap" rel="stylesheet" />
+		-->
+    <script src="../asset/js/jquery-1.8.2.min.js"></script>
+    <script src="../asset/js/jquery-ui.min.js"></script>
+    <script src="../asset/js/aos.js"></script>
+    <script src="../asset/js/common.js"></script>
+    <script src="../asset/js/site.js"></script>
+    <script src="../asset/js/slick.min.js"></script>
+    <script src="../asset/js/jquery.counterup.js"></script>
+    <script src="../asset/js/waypoints.min.js"></script>
+    <script src="../asset/js/TweenMax.js"></script>
+    <script src="../asset/js/isotope.pkgd.min.js"></script>
+    <script type="application/ld+json">
+        {
+            "@context": "http://schema.org",
+            "@type": "Person",
+            "name": "SK케미칼",
+            "url": "https://www.skchemicals.com",
+            "sameAs": [
+                "https://www.youtube.com/@official.skchemicals"
+            ]
+        }
+    </script>
+    <script type="text/javascript">
+        var pdfshow = "";
+
+        /* 브라우저 체크 (IE) */
+        var ua = navigator.userAgent.toLowerCase();
+        if (ua.indexOf('msie') != -1 || ua.indexOf('trident') != -1) {
+            var version = 11;
+            ua = /msie ([0-9]{1,}[\.0-9]{0,})/.exec(ua);
+            if (ua) {
+                version = parseInt(ua[1]);
+            }
+            var classNames = '';
+            classNames += ' is-ie';
+            classNames += ' ie' + version;
+            for (var i = version + 1; i <= 11; i++) {
+                classNames += ' lt-ie' + i;
+            }
+            document.getElementsByTagName('html')[0].className += classNames;
+        }
+
+        $(function() {
+            if ($('.datepicker').val() == '') {
+                $('.datepicker').val('2025-10-08');
+            }
+            $(".datepicker").datepicker({
+                dateFormat: 'yy-mm-dd',
+                monthNamesShort: ['1월', '2월', '3월', '4월', '5월', '6월', '7월', '8월', '9월', '10월', '11월', '12월'],
+                dayNamesMin: ['일', '월', '화', '수', '목', '금', '토'],
+                changeMonth: true, //월변경가능
+                changeYear: true, //년변경가능
+                showMonthAfterYear: true, //년 뒤에 월 표시
+            });
+        });
+
+        function fnMovePage(pageUrl) {
+            document.location.href = pageUrl;
+        }
+
+        function contact() {
+            window.location.href = "/support/email_agree.aspx?product=" + $(".depth03 a.on").text();
+        }
+
+        function en_contact() {
+            window.location.href = "/en/support/email_agree.aspx?product=" + $(".depth03 a.on").text();
+        }
+
+        /*
+        $(function () {
+            $(window).keydown(function (e) {
+                if (e.keyCode == 13) {
+                    if ((e.target || e.srcElement).nodeName != "TEXTAREA") {
+                        e.preventDefault();
+                        return false;
+                    }
+                }
+            });
+        });
+	*/
+
+        function greenWin() {
+            // var popup = window.open("https://www.skchemicals.com/greenidea", "_self");
+            console.log("greenWin disabled for local testing");
+        }
+
+
+
+        function youtubeWin() {
+            // var popup = window.open("https://www.youtube.com/@official.skchemicals", "pop", "width=900,height=700,left=0,scrollbars=yes");
+            console.log("youtubeWin disabled for local testing");
+        }
+    </script>
+
+
+
+</head>
+
+<body>
+    <a href="#ctn-body" class="go-container">본문바로가기</a>
+    <form method="post" action="./" id="form1">
+        <div class="aspNetHidden">
+            <input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="AVce0bOh80e9jDl7EfuaXIolv81lha250j0bo7SNgeG66X49FW4yq0Ys8ElCW6/9wj7sfpjluUCxjwGqSNa5a3qmp3z9wERjFfMZ9Xr2luSdJJTyt4OY+ameL7quQY8/MA2wvOHr+dt0BvjPR6pvoHke7IKKyEPdj7o5LBljzHhL8LSHA1VXRr3ruREfprpA6rsm5Oz/2PmIUGFx79P9DVUyR3e8i1v0q9LWMxPpq7uKgsegfevvs7ZNjAZtkIP7WJmQtHtc1BHm+56q87sPeA1wodmbY0DSIY284caUGKgvM8jWXf01W7ZQ1ot95CR8GcphDkxXnwdTUy/MLuNATHc2o/bbIRYi1hgzxyxqWEbLiTIAAA/o5PIEkiom8X1t6Rljm/LFLkKyMhauuAoyGg4myRQShZD+IEP+mcS8cbTxVFhT0MR2QENFQUsTStZ+yRQekiM6/HJ1C4CTGbOrbLGf5agmOIs+9g5ZAMtht5krgdMeY1ZYNZ+sGsluNo2uzQ6eb40zm6a8sBm6XYmDDQ6LDFKr7JHJYY6xUFgJ8w5L6yXQUD+IjYhbv0EYjKmvf5eNItMlcQdEsTjHuG3REu5FFhfde/hj/KJW6rijd8xBtVsurU0pyD5M4MJHXIIhIT/p0D6D4cZAcrFJLf5i9A+EIVh72XzA+K6uf/JcNgUY/sDe0KRqJu3r2dwPVKYcD5azhjHYZ7lqhcX0H6FXAP7Mz7EttFOGvqAdldKT/FnPW9cwNQpsVzZsebZSNCTZrSoCTKaYg27uiFZwGdOJQFC+Pz+uRebu03c6KeXx3Y5F3teiKr8GzohFHRgHcqt4c+duzOiH9mUmYEo91Q0itlp70fzDj+2j6xKXok3NCTddD3Wy3/3lK8ww7s286QP9YCJHZIFRrwdc67tHZ6llpPNG+TJCs8tEe0KXKUm7lD2nVJ7rEbgOtntzVa4T2gTxUo01TRnvOqhj5BfDQdaGStGEg71ShUyZH8IEXkcg43u+sJ7nJEYwHXpDMtSYIZs1Wc5Fg1Symb1NTBPafy0CWE7rEbaDVBrA11Ke4fWRv07EUPIgh9Xba4xBAvLrgzaMeE/htywXJNVDfJq5Ts+W+xyZ4M2X1pmjEXQBtvofmCCYzT1QQfup/ZbpkjQqAgIt2aDVDiG/9fbSxPboOqG97/v5builtiX8td/C8T7AMPp48dLeU/RTFNvntAw7EUXU5ESR0fhinfJSsN/Z8tpO87g+c57bihJeIxot4JCmTgjDJFSBVylWGoHtXIZR0rZ/YKq6SZmVW8WwnyA7Zqap50grSTYwnehYYqcKKJSEq6RUoP2wOg61SROwefU+5uFblSWF0MgEmGx4QSoM2AT+9gIBEBf3vWT44pxkBV2oyrRRx3KD2hFk+8kOrmQRB84dNpk3DYL5oaMeNp6abnhKmRrJ3V5PwjhD7Z2VCAb0fWu+8ebIzOozLhWsNAX1l+qdbcJh8ud4ii430hXKKfMGMtGfmZxRnY4RwEyhJ2qv1M2icZdsr15y0HhoSo5qCXGQkZ2+oDVF+9tVqsX437mNSnJsjguWWc5+l0vENPjv3zeQ24M+NdNyAQflQTb9Q/FHvOtSwCgDVIesr6k3GNH0K4FJGrKA2HgNPblwJC7recYab0/ciPFfY9gLw9V0v2PFqiRV2QlJISlVfQjBYv3a48NvdvTBrvbZPcDjc1WeG1DA99OhRH5OlTYXKmu+KpOoAzZp5399kA/Yl0A7uxcbWh4HJSk75cRfKhUGZOeVkaKoz15FK6jxFx+A65LBdZrVw9B1Y3fQqo70rgDAtwHckAUgCsWY8IQmRSNUY/7SBevT4JtsI6ziD64v/+09VnIalKeGScgXX0Gjo7kaov4sXeUCjdmJVCziDaEoH83MndQiTj2oOZ1xBQAuaqiu7PUcf1d/lMg4VZZAzzblGL4KxBd/I6hnsNFldI2xzgLIUxu+74j0aY3jzJUTpPni8VL/y+y/ck+Zkdm88zB6QgpTQH1EF4U9K9yQ1GsofGvZATA="
+            />
+        </div>
+
+        <script language="javascript">
+            function Skcc_CanSelect() {
+                return true;
+            }
+
+            function Skcc_CanUpdate() {
+                return true;
+            }
+
+            function Skcc_CanInsert() {
+                return true;
+            }
+
+            function Skcc_CanDelete() {
+                return true;
+            }
+        </script>
+
+        <div class="aspNetHidden">
+
+            <input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="70DF1232" />
+        </div>
+        <!-- wrapper -->
+        <div class="header-menu-bg"></div>
+        <div id="wrapper">
+
+            <!-- 헤더 : 메인,서브공통_start -->
+            <header id="header" class="">
+                <h1 class="h1"><a href="/"><img src="../asset/images/common/header-logo.png" alt="자이언트SK"></a></h1>
+                <ul class="header-menu">
+                    <li class="esg-menu">
+                        <h2 class="hidden">ESG 메뉴</h2>
+                        <a href="javascript:void(0)" class="esg menu">ESG</a>
+                        <div class="menu-wrap">
+                            <div class="depth-area">
+                                <!--
+                                <div class="inner">
+                                    <img src="../asset/images/common/header-menu-bg.png" alt="ESG" class="bg-img">
+                                    <ul class="depth02-area">
+                                        <li><a href="/ESG/dbl.aspx">SK DBL</a></li>
+                                        <li><a href="/ESG/esg_01.aspx">이해관계자 경영</a></li>
+                                        <li><a href="/ESG/esg_19.aspx">중대성 평가</a></li>
+                                        <li><a href="/ESG/esg_21.aspx">ESG 경영 목표</a></li>
+                                        <li><a href="/ESG/esg_23.aspx">거버넌스</a></li>
+                                        <li><a href="/ESG/report.aspx">지속가능경영보고서</a></li>
+                                        <li><a href="https://www.skchemicals.com/gri_2022/index.html" target="_blank">ESG Reporting</a></li>		
+                                    </ul>
+                                </div>
+							-->
+                                <!--depth_inner_end -->
+                            </div>
+                            <!--depth_end -->
+                        </div>
+                        <!--menu-wrap_end -->
+                    </li>
+                    <li class="gc-menu">
+                        <h2 class="hidden">GC 메뉴</h2>
+                        <a href="/products/GC_brand.aspx" class="gc menu">Green Chemicals 사업부문</a>
+                        <div class="menu-wrap" style="overflow: hidden; display: none;">
+                            <div class="depth-area">
+                                <div class="inner">
+                                    <p class="title">Brand</p>
+                                    <ul class="depth02-area">
+                                        <li><a href="/products/SKYGREEN.aspx">SKYGREEN</a></li>
+                                        <li><a href="/products/ECOZEN.aspx">ECOZEN</a></li>
+                                        <li><a href="/products/CLARO.aspx">CLARO</a></li>
+                                        <li><a href="/products/ECOTRIA.aspx">ECOTRIA</a></li>
+                                        <li><a href="/products/SKYPET.aspx">SKYPET</a></li>
+                                        <li><a href="/products/SKYPURA.aspx">SKYPURA</a></li>
+                                        <li><a href="/products/SKYPEL.aspx">SKYPEL</a></li>
+                                        <li><a href="/products/SKYTRA.aspx">SKYTRA</a></li>
+                                        <!--<li><a href="/products/ECOTRAN.aspx">ECOTRAN</a></li>-->
+                                        <li><a href="/products/SKYDMT.aspx">SKYDMT</a></li>
+                                        <li><a href="/products/SKYCHDM.aspx">SKYCHDM</a></li>
+                                        <li><a href="/products/SKYDMCD.aspx">SKYDMCD</a></li>
+                                        <li><a href="/products/SKYCHDA.aspx">SKYCHDA</a></li>
+                                        <li><a href="/products/SKYBON.aspx">SKYBON</a></li>
+                                        <!--<li><a href="/products/SKYFLEX.aspx">SKYFLEX</a></li>-->
+                                        <li><a href="/products/ECOTRION.aspx">ECOTRION</a></li>
+                                        <li><a href="/products/CnR.aspx">CnR</a></li>
+                                        <li><a href="/products/Chemical.aspx">전자용케미칼</a></li>
+                                    </ul>
+                                </div>
+                                <!--depth_inner_end -->
+                            </div>
+                            <!--depth_end -->
+                            <div class="depth-area">
+                                <div class="inner">
+                                    <p class="title">Application</p>
+                                    <ul class="depth02-area">
+                                        <li><a href="/products/GC_Industry.aspx?sel=1">COVID-19 Personal Protective Equipment</a></li>
+                                        <li><a href="/products/GC_Industry.aspx?sel=2">Sustainable Packaging Solution</a></li>
+                                        <li><a href="/products/GC_Industry.aspx?sel=3">Cosmetic</a></li>
+                                        <li><a href="/products/GC_Industry.aspx?sel=4">Automotive</a></li>
+                                        <li><a href="/products/GC_Industry.aspx?sel=5">Consumer goods &amp; Sports</a></li>
+                                        <li><a href="/products/GC_Industry.aspx?sel=6">Electronics &amp; Home Appliance</a></li>
+                                        <li><a href="/products/GC_Industry.aspx?sel=7">Industrial Materials</a></li>
+                                        <li><a href="/products/GC_Industry.aspx?sel=8">Packaging</a></li>
+                                    </ul>
+                                </div>
+                                <!--depth_inner_end -->
+                            </div>
+                            <!--depth_end -->
+                        </div>
+                        <!--menu-wrap_end -->
+                    </li>
+                    <li class="ls-menu">
+                        <h2 class="hidden">ls메뉴</h2>
+                        <a href="/ls/main.aspx" class="ls menu">Life Science 사업부문</a>
+                        <div class="menu-wrap" style="overflow: hidden; display: none;">
+                            <div class="depth-area">
+                                <div class="inner">
+                                    <p class="title"><a href="/ls/product_list.aspx?category=전문의약품">전문의약품</a></p>
+                                    <ul class="depth02-area">
+                                        <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=근골격계">근골격계</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=비뇨기계">비뇨기계</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=소염제">소염제/진통제</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=신장">신장 / 류마티스</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=소화기계">소화기계</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=순환기계">순환기계 / 대사질환</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=중추신경계">중추신경계</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=항균제">항균제 / 항바이러스제</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=호흡기계">호흡기계</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=기타">기타</a></li>
+                                    </ul>
+                                </div>
+                                <!--depth_inner_end -->
+                            </div>
+                            <!--depth_end -->
+                            <div class="depth-area">
+                                <div class="inner">
+                                    <p class="title"><a href="/ls/product_list.aspx?category=일반의약품">일반의약품</a></p>
+                                    <ul class="depth02-area">
+                                        <li><a href="/ls/product_list.aspx?category=일반의약품&amp;subclass=감기">감기/항히스타민제</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=일반의약품&amp;subclass=비타민">비타민/무기질제</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=일반의약품&amp;subclass=소염제">소염제/진통제</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=일반의약품&amp;subclass=피부과용제">피부과용제</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=일반의약품&amp;subclass=혈액순환개선제">혈액순환개선제</a></li>
+                                        <li><a href="/ls/product_list.aspx?category=일반의약품&amp;subclass=기타">기타</a></li>
+                                    </ul>
+                                </div>
+                                <!--depth_inner_end -->
+                            </div>
+                            <!--depth_end -->
+                            <!--
+                            <div class="depth-area">
+                                <div class="inner">
+                                    <p class="title"><a href="/ls/product_list.aspx?category=건강기능식품">건강기능식품</a></p>
+                                    <ul class="depth02-area">
+                                        <li><a href="/ls/product_list.aspx?category=건강기능식품&subclass=건강기능식품">건강기능식품</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+							-->
+
+                            <div class="depth-area">
+                                <div class="inner">
+                                    <p class="title"><a href="/ls/product_list.aspx?category=트라스트%20레인보우">트라스트 레인보우</a></p>
+                                    <ul class="depth02-area">
+                                        <li><a href="/ls/product_list.aspx?category=트라스트%20레인보우&amp;subclass=소염진통제">소염진통제</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+
+                            <!--depth_end -->
+                        </div>
+                        <!--menu-wrap_end -->
+                    </li>
+                </ul>
+                <div class="all-menu">
+                    <a href="javascript:void(0)" class="sk-menu"><span></span>menu</a>
+                    <div class="gnb pc">
+                        <h2 class="hidden">케미칼 메뉴</h2>
+                        <div class="inner">
+                            <ul class="m-lang">
+                                <li><a href="/">KOR</a></li>
+                                <li><a href="/en">ENG</a></li>
+                            </ul>
+                            <ul class="depth01">
+                                <li>
+                                    <a href="javascript:void(0)" class="label">회사소개</a>
+                                    <ul class="depth02">
+                                        <li><a href="/about/abo_ceo.aspx">CEO 인사말</a></li>
+
+                                        <li><a href="/about/abo_com.aspx">회사개요</a></li>
+                                        <li><a href="/about/abo_history2010.aspx">연혁</a></li>
+
+                                        <li><a href="/about/vision.aspx">미션과 비전</a></li>
+                                        <li><a href="/about/abo_pro.aspx">인재상</a></li>
+                                        <li><a href="/about/abo_place01.aspx">국내외 사업장</a></li>
+                                        <li><a href="/about/abo_subsidiary.aspx">자회사/투자사</a></li>
+                                        <li><a href="/about/abo_recruit.aspx">채용정보</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0)" class="label">사업소개</a>
+                                    <ul class="depth02">
+                                        <li><a href="/products/GC_brand.aspx">Green Chemicals</a></li>
+                                        <li><a href="/ls/main.aspx">Life Science</a></li>
+                                    </ul>
+                                </li>
+                                <!--
+                                <li>
+                                    <a href="javascript:void(0)" class="label">ESG</a>
+                                    <ul class="depth02">
+                                    <li><a href="/ESG/dbl.aspx">SK DBL</a></li>
+                                    <li><a href="/ESG/esg_01.aspx">이해관계자 경영</a></li>
+                                    <li><a href="/ESG/esg_19.aspx">중대성 평가</a></li>
+                                    <li><a href="/ESG/esg_21.aspx">ESG 경영 목표</a></li>
+                                    <li><a href="/ESG/esg_23.aspx">거버넌스</a></li>
+                                    <li><a href="/ESG/report.aspx">지속가능경영보고서</a></li>
+                                    <li><a href="https://www.skchemicals.com/gri_2022/index.html" target="_blank">ESG Reporting</a></li>
+                                    </ul>
+                                </li>
+								-->
+                                <li>
+                                    <a href="javascript:void(0)" class="label">투자정보</a>
+                                    <ul class="depth02">
+                                        <li><a href="/ir/ir_bs01.aspx">재무정보</a></li>
+                                        <li><a href="/ir/ir_public.aspx">공시정보</a></li>
+                                        <li><a href="/ir/ir_return.aspx">배당정보</a></li>
+                                        <li><a href="/ir/notice_list.aspx">공고 </a></li>
+                                        <li><a href="/ir/ir_cal.aspx">IR</a></li>
+                                        <li><a href="https://skchemicals.dividend.im" target="_blank">배당조회</a></li>
+                                        <li><a href="/ir/ir_faq01.aspx">IR FAQ</a></li>
+                                        <li><a href="/ir/email_agree.aspx">Contact IR</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="javascript:void(0)" class="label">PR센터</a>
+                                    <ul class="depth02">
+                                        <li><a href="/prcenter/new_list.aspx">SK케미칼 소식</a></li>
+                                        <li><a href="/prcenter/tv_tr.aspx">광고</a></li>
+                                        <li><a href="/prcenter/symbol01.aspx">CI / BI</a></li>
+                                        <li><a href="/prcenter/history.aspx">SK케미칼 50년사</a></li>
+                                    </ul>
+                                </li>
+                                <!--
+                                <li>
+                                    <a href="javascript:void(0)" class="label">윤리경영</a>
+                                    <ul class="depth02">
+                                        <li><a href="/social/ethics.aspx">윤리경영 개요</a></li>
+                                        <li><a href="/social/justice.aspx">공정거래자율준수</a></li>
+                                        <li><a href="/social/advice.aspx">제보</a></li>
+                                    </ul>
+                                </li>
+								-->
+                                <li>
+                                    <a href="javascript:void(0)" class="label">Contact Us</a>
+                                    <ul class="depth02">
+                                        <li><a href="/support/email_agree.aspx">문의</a></li>
+                                        <li><a href="/support/location_map.aspx" id="subms0">찾아오시는 길</a></li>
+                                    </ul>
+                                </li>
+                                <li class="gnb-close">
+                                    <a href="javascript:void(0)" class="sk-menu close"><span></span>메뉴닫기</a>
+                                </li>
+                            </ul>
+
+                            <!-- 20201017_메뉴추가_시작 -->
+                            <!--
+                            <div class="search">
+                                <ul>
+                                    <li class="gc">
+                                        <a href="/products/GC_brand.aspx">
+                                            <span class="green">Green Chemicals</span>
+                                            제품검색
+                                        </a>
+                                    </li>
+                                    <li class="ls">
+                                        <a href="/ls/main.aspx">
+                                            <span class="orange">Life Science</span>
+                                            제품검색
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+							-->
+                            <!-- 20201017_메뉴추가_끝 -->
+                        </div>
+                    </div>
+                </div>
+                <div class="lang">
+                    <h2 class="hidden">언어선택</h2>
+                    <i></i>
+                    <a href="/en">ENG</a>
+                </div>
+            </header>
+            <section id="snb">
+                <h2 class="hidden">esg, gc, ls메뉴</h2>
+                <ul class="menu">
+                    <li>
+                        <a href="javascript:void(0)" class="esg"><span>ESG</span></a>
+                        <!--
+                        <div class="menu-wrap">
+                            <div class="menu-header">
+                                <h3 class="h3-esg">ESG</h3>
+                                <a href="javascript:void(0)" class="close">메뉴닫기</a>
+                            </div>
+                            <div class="menu-list esg-list">
+                                <ul class="depth01">
+                                        <li><a href="/ESG/dbl.aspx">SK DBL</a></li>
+                                        <li><a href="/ESG/esg_01.aspx">이해관계자 경영</a></li>
+                                        <li><a href="/ESG/esg_19.aspx">중대성 평가</a></li>
+                                        <li><a href="/ESG/esg_21.aspx">ESG 경영 목표</a></li>
+                                        <li><a href="/ESG/esg_23.aspx">거버넌스</a></li>
+                                        <li><a href="/ESG/report.aspx">지속가능경영보고서</a></li>
+                                        <li><a href="https://www.skchemicals.com/gri_2022/index.html" target="_blank">ESG Reporting</a></li>										
+                                </ul>
+                            </div>
+                        </div>
+						-->
+                    </li>
+                    <li>
+                        <a href="javascript:void(0)" class="gc"><span>Green chemicals</span></a>
+                        <div class="menu-wrap">
+                            <div class="menu-header">
+                                <h3 class="h3-gc">Green chemicals</h3>
+                                <a href="javascript:void(0)" class="close">메뉴닫기</a>
+                            </div>
+                            <div class="menu-list">
+                                <ul class="depth01">
+                                    <li>
+                                        <a href="javascript:void(0)">Brand</a>
+                                        <ul class="depth02">
+                                            <li><a href="/products/SKYGREEN.aspx">SKYGREEN</a></li>
+                                            <li><a href="/products/ECOZEN.aspx">ECOZEN</a></li>
+                                            <li><a href="/products/Claro.aspx">Claro</a></li>
+                                            <li><a href="/products/ECOTRIA.aspx">ECOTRIA</a></li>
+                                            <li><a href="/products/SKYPET.aspx">SKYPET</a></li>
+                                            <li><a href="/products/SKYPURA.aspx">SKYPURA</a></li>
+                                            <li><a href="/products/SKYPEL.aspx">SKYPEL</a></li>
+                                            <li><a href="/products/SKYTRA.aspx">SKYTRA</a></li>
+                                            <!--<li><a href="/products/ECOTRAN.aspx">ECOTRAN</a></li>-->
+                                            <li><a href="/products/SKYDMT.aspx">SKYDMT</a></li>
+                                            <li><a href="/products/SKYCHDM.aspx">SKYCHDM</a></li>
+                                            <li><a href="/products/SKYDMCD.aspx">SKYDMCD</a></li>
+                                            <li><a href="/products/SKYCHDA.aspx">SKYCHDA</a></li>
+                                            <li><a href="/products/SKYBON.aspx">SKYBON</a></li>
+                                            <!--<li><a href="/products/SKYFLEX.aspx">SKYFLEX</a></li>-->
+                                            <li><a href="/products/ECOTRION.aspx">ECOTRION</a></li>
+                                            <li><a href="/products/CnR.aspx">CnR</a></li>
+                                            <li><a href="/products/Chemical.aspx">전자용케미칼</a></li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="javascript:void(0)">Industry</a>
+                                        <ul class="depth02">
+                                            <li><a href="/products/GC_Industry.aspx?sel=1">COVID-19 Personal Protective Equipment</a></li>
+                                            <li><a href="/products/GC_Industry.aspx?sel=2">Sustainable Packaging Solution</a></li>
+                                            <li><a href="/products/GC_Industry.aspx?sel=3">Cosmetic</a></li>
+                                            <li><a href="/products/GC_Industry.aspx?sel=4">Automotive</a></li>
+                                            <li><a href="/products/GC_Industry.aspx?sel=5">Consumer goods &amp; Sports</a></li>
+                                            <li><a href="/products/GC_Industry.aspx?sel=6">Electronics &amp; Home Appliance</a></li>
+                                            <li><a href="/products/GC_Industry.aspx?sel=7">Industrial Materials</a></li>
+                                            <li><a href="/products/GC_Industry.aspx?sel=8">Packaging</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <a href="javascript:void(0)" class="ls"><span>Life science</span></a>
+                        <div class="menu-wrap">
+                            <div class="menu-header">
+                                <h3 class="h3-ls">Life science</h3>
+                                <a href="javascript:void(0)" class="close"><span></span>메뉴닫기</a>
+                            </div>
+                            <div class="menu-list">
+                                <ul class="depth01">
+                                    <li>
+                                        <a href="javascript:void(0)">전문의약품</a>
+                                        <ul class="depth02">
+                                            <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=근골격계">근골격계</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=비뇨기계">비뇨기계</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=소염제">소염제/진통제</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=신장">신장 / 류마티스</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=소화기계">소화기계</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=순환기계">순환기계 / 대사질환</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=중추신경계">중추신경계</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=항균제">항균제 / 항바이러스제</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=전문의약품&amp;subclass=호흡기계">호흡기계</a></li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="javascript:void(0)">일반의약품</a>
+                                        <ul class="depth02">
+                                            <li><a href="/ls/product_list.aspx?category=일반의약품&amp;subclass=감기">감기/항히스타민제</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=일반의약품&amp;subclass=비타민">비타민/무기질제</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=일반의약품&amp;subclass=소염제">소염제/진통제</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=일반의약품&amp;subclass=피부과용제">피부과용제</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=일반의약품&amp;subclass=혈액순환개선제">혈액순환개선제</a></li>
+                                            <li><a href="/ls/product_list.aspx?category=일반의약품&amp;subclass=기타">기타</a></li>
+                                        </ul>
+                                    </li>
+                                    <!-- <li>
+                                        <a href="javascript:void(0)">건강기능식품</a>
+                                        <ul class="depth02">
+                                            <li><a href="javascript:void(0)">건강기능식품</a></li>
+                                        </ul>
+                                    </li> -->
+                                    <li>
+                                        <a href="javascript:void(0)">트라스트 레인보우</a>
+                                        <ul class="depth02">
+                                            <li><a href="javascript:void(0)">트라스트 레인보우</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+            <!-- 헤더 : 메인,서브공통_end -->
+
+
+            <section class="main-visual main-visual02">
+                <!-- <h2>메인비쥬얼</h2> -->
+                <div class="main-slide">
+                    <div class="slide slide01">
+                        <div class="bg"></div>
+                        <div class="descriptions">
+                            <p class="txt01">We care for the future.</p>
+                            <p class="txt02">Healthcare, Earthcare</p>
+                            <p class="txt03">환경을 생각하는 화학ㆍ생명을 지켜가는 과학ㆍ행복을 열어가는 기업<span>SK케미칼이 만들어 갑니다.</span></p>
+                        </div>
+                    </div>
+
+
+                    <div class="slide slide02">
+                        <div class="bg"></div>
+                        <div class="descriptions">
+                            <p class="txt01">We care for the future.</p>
+                            <p class="txt02">Healthcare, Earthcare</p>
+                            <p class="txt03">환경을 생각하는 화학ㆍ생명을 지켜가는 과학ㆍ행복을 열어가는 기업<span>SK케미칼이 만들어 갑니다.</span></p>
+                        </div>
+                    </div>
+                    <div class="slide slide03">
+                        <div class="bg"></div>
+                        <div class="descriptions">
+                            <p class="txt01">We care for the future.</p>
+                            <p class="txt02">Healthcare, Earthcare</p>
+                            <p class="txt03">환경을 생각하는 화학ㆍ생명을 지켜가는 과학ㆍ행복을 열어가는 기업<span>SK케미칼이 만들어 갑니다.</span></p>
+                        </div>
+                    </div>
+
+
+                </div>
+                <!-- 메인롤링 시작 -->
+                <!--
+                <div class="slide-option">
+                    <div class="page-number">
+                    </div>
+                    <div class="progress">
+                        <div class="pro-bar pro-ani"></div>
+                    </div>
+                    <p class="txt">Healthcare, Earthcare</p>
+                    <a href="javascript:void(0)" class="play btn on">메인 비쥬얼 슬라이드 재생</a>
+                    <a href="javascript:void(0)" class="pause btn">메인 비쥬얼 슬라이드 멈춤</a>
+                </div>
+				-->
+                <!-- 메인롤링 끝 -->
+                <div class="scroll-down">
+                    <p>&nbsp; Scroll Down &nbsp;</p>
+                </div>
+                <div id="particles-js">
+
+                </div>
+                <script src="../asset/js/particles.js"></script>
+                <script src="../asset/js/app.js"></script>
+            </section>
+            <div id="ctn-body"></div>
+            <section class="main_content">
+                <div class="vision">
+                    <h2 class="h2" data-aos="fade-up">Vision<a></a></h2>
+                    <p class="txt01" data-aos="fade-up">친환경 소재와 Total Healthcare Solution을 제공하는</p>
+                    <p class="txt02" data-aos="fade-up">Global Leading Company</p>
+                    <p class="txt03" data-aos="fade-up">Global leading solution provider in eco-friendly material and total healthcare</p>
+                    <a href="/about/vision.aspx" class="more-btn" data-aos="fade-up">더보기</a>
+                </div>
+                <div class="global">
+                    <h2 data-aos="fade-up">Total Solution Provider <span>SK chemicals</span></h2>
+                    <div class="visual" data-aos="fade-up">
+                        <div class="box box01">
+                            <p class="title">친환경소재</p>
+                            <ul>
+                                <li>코폴리에스터</li>
+                                <li>고기능소재</li>
+                                <li>바이오폴리머 </li>
+                            </ul>
+                        </div>
+                        <div class="box box02">
+                            <p class="title">Total <span>Healthcare</span></p>
+                            <ul>
+                                <li>합성신약<br/></li>
+                                <li>천연물</li>
+                                <li>바이오</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="txt" data-aos="fade-up">친환경 소재와 Healthcare의 Total Solution제공·Global 경쟁우위확보</p>
+                </div>
+                <div class="business">
+                    <h2 class="h2" data-aos="fade-up">Our Business</h2>
+                    <div class="gc box">
+                        <div class="bg" data-aos="fade-right"></div>
+                        <div class="txt-box">
+                            <a href="/products/GC_brand.aspx" class="title"><span><i>Green Chemicals</i></span> <span><i>Business</i></span></a>
+                            <a href="/products/GC_brand.aspx" class="more-btn out">더보기</a>
+                            <p class="txt">친환경 소재 Solution Provider</p>
+                            <div class="over-box">
+                                <p>
+                                    <span>SK케미칼은 Bisphenol 유도체(BPA 등) 성분이 포함되지 않은</span>
+                                    <span>고투명, 고내열 코폴리에스터,금속을 대체할 수 있는</span>
+                                    <span>내열성과 내구성을 갖춘 슈퍼엔지니어링 플라스틱</span>
+                                    <span>(Super Engineering Plastic) 등 고부가가치 화학소재</span>
+                                    <span>생산을 통해 국내외 화학 분야의 대표 기업으로 자리매김 했습니다.</span>
+                                    <span>이를 바탕으로 플라스틱 재활용과 바이오 원료</span>
+                                    <span>기반 플라스틱 등 지구의 환경을 보호할 수 있는 </span>
+                                    <span>친환경 소재 개발을 통해 Global Leading Company로 도약하고 있습니다. </span>
+                                </p>
+                                <a href="/products/GC_brand.aspx" class="more-btn">더보기</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ls box">
+                        <div class="bg" data-aos="fade-left"></div>
+                        <div class="txt-box">
+                            <a href="/ls/main.aspx" class="title"><span><i>Life Science</i></span><br /> <span><i>Business</i></span></a><br />
+                            <a href="/ls/main.aspx" class="more-btn out">더보기</a>
+                            <p class="txt">Total Healthcare Solution Provider</p>
+                            <div class="over-box">
+                                <p>SK케미칼 Life Science Business은 <span>합성 신약, 천연물, 바이오 등</span> <span>다양한 영역에서 지속적으로 성과를 내고 있으며,</span> 인류의 건강의 가치를 실현하며 <span>국민 건강 증진에 앞장 서고 있습니다.</span></p>
+                                <a href="/ls/main.aspx" class="more-btn">더보기</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="news">
+                    <h2 class="h2" data-aos="fade-up">SK chemicals News</h2>
+                    <div class="inner">
+                        <div class="board">
+                            <ul>
+                                <li data-aos='fade - up'>
+                                    <a href='/prcenter/new_view.aspx?serno=3720'>
+                                        <div class='date'>
+                                            <p class='day'>2</p>
+                                            <p class='month'>2025.10</p>
+                                        </div>
+                                        <p class='title'>“플라스틱의 새로운 패러다임 공유” SK케미칼, 한국고분자학회 추계 학술대회 참가</p>
+                                        <div class='thum'><img src='/imgup/news/2025-10-02.JPG' width='200' height='129' alt='“플라스틱의 새로운 패러다임 공유” SK케미칼, 한국고분자학회 추계 학술대회 참가' /></div>
+                                    </a>
+                                </li>
+                                <li data-aos='fade - up'>
+                                    <a href='/prcenter/new_view.aspx?serno=3718'>
+                                        <div class='date'>
+                                            <p class='day'>1</p>
+                                            <p class='month'>2025.10</p>
+                                        </div>
+                                        <p class='title'>SK케미칼, 세계 최대 플라스틱 전시회 참가… 상용화까지 이룬 소재·완제품 70여종 전시</p>
+                                        <div class='thum'><img src='/imgup/news/2025-10-01.jpg' width='200' height='129' alt='SK케미칼, 세계 최대 플라스틱 전시회 참가… 상용화까지 이룬 소재·완제품 70여종 전시' /></div>
+                                    </a>
+                                </li>
+                                <li data-aos='fade - up'>
+                                    <a href='/prcenter/new_view.aspx?serno=3715'>
+                                        <div class='date'>
+                                            <p class='day'>25</p>
+                                            <p class='month'>2025.9</p>
+                                        </div>
+                                        <p class='title'>SK케미칼, 발달장애인과 함께한 추석맞이 봉사활동</p>
+                                        <div class='thum'><img src='/imgup/news/2025-09-25.jpg' width='200' height='129' alt='SK케미칼, 발달장애인과 함께한 추석맞이 봉사활동' /></div>
+                                    </a>
+                                </li>
+
+                            </ul>
+                            <div class="more">
+                                <a href="/prcenter/new_list.aspx" class="more-btn" title="SK케미칼 소식">더보기</a>
+                            </div>
+                        </div>
+                        <!--<iframe class="info-box" data-aos="fade-up" src="/main/Securities.aspx" scrolling="no" frameBorder="0" title="주가정보"></iframe>-->
+                    </div>
+                </div>
+                <div class="quick" data-aos="fade-up">
+                    <h2 class="hidden">Project Lab, SK케미칼 50년사,SKYebid 바로가기 메뉴</h2>
+                    <div class="inner">
+                        <!--
+                        <div class="box">
+                            <img src="../asset/images/img/main-img05.png" alt="project Lab">
+                            <p class="title">Project Lab</p>
+                            <p class="txt">플라스틱 제품 상품화지원 <span>Project Lab 바로가기 </span></p>
+                            <a href="http://projectlab.skchemicals.com" target="_blank" class="btn" title="Project Lab 페이지로 이동합니다. 새 창으로 열림">더보기</a>
+                        </div>
+					-->
+                        <div class="box">
+                            <img src="../asset/images/img/main-img06.png" alt="SK케미칼 50년사">
+                            <p class="title">SK케미칼 50년사</p>
+                            <p class="txt">SK chemicals 50-Year <span>History 1969~2019</span></p>
+                            <a href="javascript:void(0)" class="btn" title="SK케미칼 50년사 페이지로 이동합니다. 새 창으로 열림">더보기</a>
+                        </div>
+                        <div class="box">
+                            <img src="../asset/images/img/main-img07.png" alt="SKYebid">
+                            <p class="title">SKYebid</p>
+                            <p class="txt">전자입찰 사이트 <span>SKYebid 바로가기</span></p>
+                            <a href="javascript:void(0)" class="btn" title="SKYebid  페이지로 이동합니다. 새 창으로 열림">더보기</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="qa">
+                    <a href="/support/email_agree.aspx">
+                        <div class="txt-box">
+                            <h2>고객문의</h2>
+                            <p>고객님의 목소리에 항상 귀 기울이겠습니다.</p>
+                            <span class="more-btn">더보기</span>
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <script>
+                //$(function () {
+                //    getList();
+                //});
+
+                //function getList() {
+                //    document.domain = "krx.co.kr";
+
+
+                //    $.ajax({
+                //        type: "POST",
+                //        url: "http://asp1.krx.co.kr/servlet/krx.asp.XMLSise?code=285130",
+                //        data: null,
+                //        contentType: "application/json; charset=utf-8",
+                //        dataType: "json",
+                //        success: function (rdata) {
+                //            console.info(rdata);
+                //        }
+                //    });
+                //}
+
+                /*** 팝업창 ****/
+                function getCookie(name) {
+
+                    var nameOfCookie = name + "=";
+                    var x = 0;
+                    while (x <= document.cookie.length) {
+
+                        var y = (x + nameOfCookie.length);
+                        if (document.cookie.substring(x, y) == nameOfCookie) {
+                            if ((endOfCookie = document.cookie.indexOf(";", y)) == -1) endOfCookie = document.cookie.length;
+                            return unescape(document.cookie.substring(y, endOfCookie));
+                        }
+                        x = document.cookie.indexOf(" ", x) + 1;
+                        if (x == 0) break;
+                    }
+                    return "";
+                }
+
+
+                //팝업창
+
+
+                if (getCookie("sk_003") != "done") {
+                    //window.open("https://www.skchemicals.com/main/popup3.aspx", "sk_003", "width=480,height=455,left=0,scrollbars=yes");
+                }
+
+
+                /*
+                if ( getCookie("sk_001") != "done" )
+                {
+                  window.open("https://www.skchemicals.com/main/popup.aspx", "sk_001", "width=600,height=405,left=0,scrollbars=yes");
+                }*/
+
+                /*
+                if (getCookie("sk_002") != "done") {
+                    window.open("https://www.skchemicals.com/main/popup2.aspx", "sk_002", "width=490,height=516,left=600,scrollbars=yes");
+                }
+                */
+            </script>
+
+
+            <div class="main-layer-popup report2023">
+                <div class="ctn">
+                    <div class="img-wrap">
+                        <p class="title">2024 Sustainability Report</p>
+                        <img src="/imgup/popup/popup-report-cover-2024.jpg" alt="2024 Sustainability Report">
+                        <ul class="btn-area">
+                            <li><a href="javascript:void(0)" class="btn download" tabindex="1">KOR.pdf</a></li>
+                            <li><a href="javascript:void(0)" class="btn download" tabindex="1">ENG.pdf</a></li>
+                            <!--<li><a href="/imgup/pdf/2022_eng.pdf" target="_blank" class="btn download"tabindex="2">ENG.pdf</a></li>-->
+                        </ul>
+                    </div>
+
+                    <!--
+                <div class="img-wrap">
+                    <p class="title">Human Rights</p>
+                    <img src="/imgup/popup/popup-report04.png" alt0="Human Rights Report">
+                    <ul class="btn-area">
+                        <li><a href="https://esg.skchemicals.com/images/document/pdf/2024_SK케미칼_인권경영보고서_국문.pdf"  target="_blank" class="btn download"tabindex="3">KOR.pdf</a></li>
+                        <li><a href="https://esg.skchemicals.com/images/document/pdf/2024_SK_chemicals_Human_Rights_Report.pdf" target="_blank" class="btn download"tabindex="4">ENG.pdf</a></li>
+                    </ul>
+                </div>
+				-->
+
+                </div>
+                <ul class="btn-wrap">
+                    <li><a href="javascript:oneDayWin();" tabindex="5">오늘 하루닫기</a></li>
+                    <li><a href="javascript:closeWin();" class="close" tabindex="6">닫기</a></li>
+                </ul>
+            </div>
+
+            <script>
+                function setCookie(name, value, expiredays) {
+                    var todayDate = new Date();
+                    todayDate.setDate(todayDate.getDate() + expiredays);
+                    document.cookie = name + "=" + escape(value) + "; path=/; expires=" + todayDate.toGMTString() + ";"
+                }
+
+
+                function closeWin() {
+                    $(".main-layer-popup").hide();
+                }
+
+                function oneDayWin() {
+                    setCookie("sk_001", "done", 1);
+                    $(".main-layer-popup").hide();
+                }
+
+                if (getCookie("sk_001") == "done") {
+                    $(".main-layer-popup").hide();
+                }
+
+
+                // 배당조회 서비스 윈도우 팝업 - 로컬 테스트용 비활성화
+                /*
+                $(function() {
+                    if (!getCookie("sk_window_001")) {
+                        // window.open('/main/popup_250807.html', '_blank', 'width=400, height=376');
+                    }
+                });
+                */
+            </script>
+
+
+
+            <!-- 푸터,aside : 메인,서브공통_start -->
+            <aside id="aside">
+                <h2 class="hidden">퀵메뉴</h2>
+                <ul class="quick">
+                    <li class="list">
+                        <div id="contentpdf"></div>
+                    </li>
+                    <li class="list">
+                        <!--<a href="javascript:greenWin()" class="youtube"><img src="/imgup/popup/re_icon.jpg" alt="공모전 바로가기"></a>-->
+                        <a href="javascript:youtubeWin()" class="youtube"><img src="/imgup/popup/youtube.png" alt="SK케미칼 유튜브 바로가기" title="새 창 열림"></a>
+                        <a href="javascript:void(0)" class="top"><img src="../asset/images/common/icon-arrow-u-b.png" alt="상단으로 이동"></a>
+                    </li>
+                </ul>
+            </aside>
+            <footer id="footer">
+                <h2 class="hidden">하단내용</h2>
+                <div class="inner">
+                    <div class="group01">
+                        <div class="links">
+                            <ul class="site">
+                                <li><a href="/support/privacy.aspx">홈페이지 개인정보처리방침</a></li>
+                                <li><a href="/support/privacy2.aspx">세일즈 클라우드 개인정보처리방침</a></li>
+                                <li><a href="/support/email_agree.aspx">고객지원 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</a></li>
+                                <li><a href="https://esg.skchemicals.com/kr/sustainability.html" target="_blank">지속가능경영 리포트</a></li>
+                            </ul>
+                            <!--
+                            <ul class="social">
+                                <li><a title="새창열림" href="javascript:goFacebook('https://www.skchemicals.com','SK chemicals','SK chemicals');" class="facebook"><img src="../asset/images/common/footer-facebook.png" alt="페이스북" title="새창열림"></a></li>
+                                <li><a title="새창열림" href="javascript:goTwitter('SK chemicals','http://www.skchemicals.com/main.do?lang=ko');" class="tweeter"><img src="../asset/images/common/footer-tweet.png" alt="트위터" title="새창열림"></a></li>
+                            </ul>
+							-->
+                        </div>
+                        <ul class="info">
+                            <li>[13494] 경기도 성남시 분당구 판교로 310 TEL.02)2008-2008 </li>
+                            <li>SK케미칼(주) 대표이사 김철, 안재현 사업자등록번호 846-81-00915</li>
+                            <li>Copyright(c) SK chemicals. All Right Reserved.</li>
+                            <li class="img">
+                                <img src="/asset/images/common/footer-icon.png" alt="과학기술정보통신부 WA WEB접근성품질인증마크 한국웹접근성인증평가원">
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="group02">
+                        <a title="새창열림" href="javascript:void(0)" class="advice-go">
+                            <p class="title">SK윤리경영 상담 &middot; 제보</p>
+                            <p class="txt">SK케미칼의 협력사, 고객, 그 외 제3자를 포함한 모든 이해관계자 제보 가능</p>
+                            <p class="go">바로가기</p>
+                        </a>
+                        <div class="family">
+                            <select id="link_url" name="link_url" title="SK그룹 홈페이지 이동">
+							<option value="http://www.sk.com" selected="selected">SK Group</option>
+							<option value="https://www.skdiscovery.com/kr/main.do">SK디스커버리</option>
+                            <option value="https://www.skbioscience.co.kr/kr/main.do">SK바이오사이언스</option>
+                            <option value="https://www.skplasma.com/kr">SK플라즈마</option>
+                            <option value="">--------------------</option>
+							<option value="http://www.skinnovation.com/main/main.asp">SK이노베이션</option>
+							<option value="http://skenergy.com/main/main.asp">SK에너지</option>
+							<option value="http://skglobalchemical.com/main/main.asp">SK종합화학</option>
+							<option value="http://www.sklubricants.com/kor/main/main.html">SK루브리컨츠</option>
+							<option value="http://www.skincheonpetrochem.com/">SK인천석유화학</option>
+							<option value="http://www.skc.kr/">SKC</option>
+							<option value="http://www.skens.com/sk/main.jsp">SK E&amp;S</option>
+							<option value="http://www.skgas.co.kr/">SK가스</option>
+							<option value="http://www.sktelecom.com/">SK텔레콤</option>
+							<option value="http://www.skcc.com/">SK C&amp;C</option>
+							<option value="http://www.skplanet.com/">SK플래닛</option>
+							<option value="http://www.skhynix.com/kor/index.jsp">SK하이닉스</option>
+							<option value="http://www.skbroadband.com">SK브로드밴드</option>
+							<option value="http://www.sktelesys.co.kr/">SK텔레시스</option>
+							<option value="http://www.sktelink.com/">SK텔링크</option>
+							<option value="http://corp.nate.com/">SK커뮤니케이션즈</option>
+							<option value="http://www.sknetworks.com/">SK네트웍스</option>
+							<option value="http://www.skec.co.kr/">SK건설</option>
+							<option value="http://www.skshipping.co.kr/kor/index.aspx">SK해운</option>
+							<option value="http://www.sks.co.kr/">SK증권</option>
+							<option value="http://www.skcareers.com/DefaultTRM.aspx">SK채용</option>
+                            </select>
+                            <a href="javascript:link_url_go()" class="go" title="새창열림">이동</a>
+                        </div>
+                    </div>
+                    <script>
+                        function link_url_go() {
+                            var val = $('#link_url').val();
+                            window.open(val, "_blank");
+                            //return false;
+                        }
+                    </script>
+                </div>
+            </footer>
+            <!-- 푸터,aside : 메인,서브공통_end -->
+
+        </div>
+
+        <script language="Javascript">
+        </script>
+    </form>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LLKJHX1F0Y"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-LLKJHX1F0Y');
+    </script>
+</body>
+
+</html>
