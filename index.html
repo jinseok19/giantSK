@@ -32,7 +32,8 @@
 
         /* 헤더 스타일 - 전문적인 회사 홈페이지 스타일 */
         #header {
-            height: 80px;
+            height: auto;
+            min-height: 80px;
             width: 100%;
             position: fixed;
             top: 0;
@@ -58,22 +59,28 @@
             justify-content: center;
             align-items: center;
             height: 100%;
-            margin-left: 220px;
+            margin-left: 200px;
+            margin-right: 150px;
+            gap: 0 10px;
+            padding: 10px 0;
         }
         .header-menu li {
-            margin: 0 35px;
+            margin: 0 15px;
             position: relative;
+            white-space: nowrap;
+            flex-shrink: 0;
         }
         .header-menu li a {
             color: #333;
             text-decoration: none;
-            font-size: 16px;
+            font-size: 15px;
             font-weight: 500;
-            padding: 30px 0;
+            padding: 20px 5px;
             transition: color 0.3s;
             position: relative;
             display: block;
             cursor: pointer;
+            white-space: nowrap;
         }
         .header-menu li .menu-toggle {
             display: none;
@@ -430,7 +437,18 @@
                 left: 20px;
             }
             .header-menu {
-                display: none;
+                margin-left: 180px;
+                justify-content: flex-start;
+                overflow-x: auto;
+                padding: 0 20px;
+            }
+            .header-menu li {
+                margin: 0 15px;
+                flex-shrink: 0;
+            }
+            .header-menu li a {
+                font-size: 14px;
+                padding: 20px 0;
             }
             .lang {
                 right: 20px;
