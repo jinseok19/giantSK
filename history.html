@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+    <title>자이언트SK 50년사 - 자이언트SK</title>    
+    <meta name="title" content="자이언트SK 50년사 - 자이언트SK" />
+    <meta name="description" content="자이언트SK의 50년 역사와 성장 과정을 소개합니다." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.skchemicals.com/" />
+    <meta property="og:title" content="자이언트SK 50년사 - 자이언트SK" />
+    <meta property="og:description" content="자이언트SK의 50년 역사와 성장 과정을 소개합니다." />
+    <meta property="og:image" content="/asset/images/common/header-logo.png" />
+    <link rel="shortcut icon" type="image/png" href="/asset/images/favicon_32x32.png" sizes="32x32" />
+    <style>
+        /* 기본 폰트 설정 */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; line-height: 1.5em; }
+        html, body { width: 100%; height: 100%; margin: 0; padding: 0; font-size: 16px; color: #333; -webkit-text-size-adjust: 100%; font-weight: 400; }
+
+        /* 헤더 스타일 - 전문적인 회사 홈페이지 스타일 */
+        #header {
+            height: 100px !important;
+            width: 100% !important;
+            position: fixed !important;
+            top: 0 !important;
+            left: 0 !important;
+            right: 0 !important;
+            background: #fff !important;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+            z-index: 1000 !important;
+            border-bottom: 1px solid #e5e5e5 !important;
+        }
+        #header .h1 {
+            width: 100px !important;
+            position: absolute !important;
+            left: 30px !important;
+            top: 50% !important;
+            transform: translateY(-50%) !important;
+        }
+        #header .h1 a img { width: 100%; height: auto; }
+
+        /* 메인 메뉴 스타일 - 전문적이고 깔끔하게 */
+        .header-menu {
+            display: flex !important;
+            justify-content: center !important;
+            align-items: center !important;
+            height: 100% !important;
+            position: absolute !important;
+            left: 50% !important;
+            transform: translateX(-50%) !important;
+            gap: 0 25px !important;
+            padding: 15px 0 !important;
+            width: auto !important;
+        }
+        .header-menu li {
+            margin: 0 !important;
+            position: relative !important;
+            white-space: nowrap !important;
+            flex-shrink: 0 !important;
+        }
+        .header-menu li a {
+            color: #333 !important;
+            text-decoration: none !important;
+            font-size: 15px !important;
+            font-weight: 500 !important;
+            padding: 15px 12px !important;
+            transition: color 0.3s !important;
+            position: relative !important;
+            display: block !important;
+            cursor: pointer !important;
+            white-space: nowrap !important;
+        }
+        .header-menu li a:hover {
+            color: #0066cc !important;
+        }
+
+        /* 언어 선택 스타일 */
+        .lang {
+            position: absolute !important;
+            right: 30px !important;
+            top: 50% !important;
+            transform: translateY(-50%) !important;
+        }
+        .lang a {
+            color: #333 !important;
+            text-decoration: none !important;
+            font-size: 14px !important;
+            padding: 8px 12px !important;
+            border: 1px solid #ddd !important;
+            border-radius: 4px !important;
+            transition: background-color 0.2s !important;
+        }
+        .lang a:hover {
+            background-color: #f8f9fa !important;
+        }
+
+        /* 서브 비주얼 스타일 */
+        .sub-visual {
+            height: 300px;
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 100px;
+            color: white;
+        }
+        .sub-visual h2 {
+            font-size: 42px;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        /* 컨텐츠 스타일 */
+        .content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #e5e7eb;
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            display: flex;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) {
+            flex-direction: row;
+        }
+
+        .timeline-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .timeline-content {
+            flex: 1;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            position: relative;
+            margin: 0 40px;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: 0;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-right: 0;
+        }
+
+        .timeline-year {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            background: #8b5cf6;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 16px;
+            z-index: 10;
+            white-space: nowrap;
+        }
+
+        .timeline-content h3 {
+            font-size: 24px;
+            color: #8b5cf6;
+            margin-bottom: 15px;
+        }
+
+        .timeline-content p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .timeline-content ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .timeline-content li {
+            padding: 5px 0;
+            position: relative;
+            padding-left: 20px;
+            color: #555;
+        }
+
+        .timeline-content li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #8b5cf6;
+            font-weight: bold;
+        }
+
+        .intro-section {
+            text-align: center;
+            margin-bottom: 60px;
+            padding: 40px;
+            background: #f8f9fa;
+            border-radius: 12px;
+        }
+
+        .intro-section h2 {
+            font-size: 36px;
+            color: #8b5cf6;
+            margin-bottom: 20px;
+        }
+
+        .intro-section p {
+            font-size: 18px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* 반응형 */
+        @media (max-width: 768px) {
+            .header-menu {
+                gap: 0 15px !important;
+            }
+            .header-menu li a {
+                font-size: 14px !important;
+                padding: 12px 8px !important;
+            }
+            .sub-visual h2 {
+                font-size: 32px;
+            }
+            .timeline::before {
+                left: 30px;
+            }
+            .timeline-item {
+                flex-direction: row !important;
+            }
+            .timeline-content {
+                margin-left: 80px !important;
+                margin-right: 0 !important;
+            }
+            .timeline-year {
+                left: 30px;
+                transform: translateX(-50%);
+            }
+            .content {
+                padding: 60px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header" class="">
+        <h1 class="h1"><a href="/"><img src="./asset/images/common/header-logo.png" alt="자이언트SK"></a></h1>
+        <ul class="header-menu">
+            <li><a href="/about.html">회사소개</a></li>
+            <li><a href="/business.html">사업소개</a></li>
+            <li><a href="/ir.html">투자정보</a></li>
+            <li><a href="/prcenter.html">PR센터</a></li>
+            <li><a href="/contact.html">Contact Us</a></li>
+        </ul>
+        <div class="lang">
+            <h2 class="hidden">언어선택</h2>
+            <a href="/en">ENG</a>
+        </div>
+    </header>
+
+    <div class="sub-visual">
+        <h2>자이언트SK 50년사</h2>
+    </div>
+
+    <div class="content">
+        <div class="intro-section">
+            <h2>50년의 여정, 미래로의 도약</h2>
+            <p>자이언트SK는 1970년 창립 이래 50여 년간 대한민국 화학 산업의 선도 기업으로서<br>
+            지속적인 혁신과 성장을 거듭하며 글로벌 경쟁력을 확보해왔습니다.</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-year">1970년대</div>
+                <div class="timeline-content">
+                    <h3>창립과 기반 구축</h3>
+                    <p>자이언트SK의 역사가 시작된 시기입니다.</p>
+                    <ul>
+                        <li>1974년: 회사 설립</li>
+                        <li>1975년: 첫 번째 생산 공장 가동</li>
+                        <li>1978년: 연구개발센터 설립</li>
+                        <li>1979년: 해외 진출 시작</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-year">1980년대</div>
+                <div class="timeline-content">
+                    <h3>성장과 확장</h3>
+                    <p>국내 시장을 기반으로 지속적인 성장을 이루었습니다.</p>
+                    <ul>
+                        <li>1982년: 상장 및 주식시장 진출</li>
+                        <li>1985년: 기술 혁신 센터 구축</li>
+                        <li>1987년: 해외 지사 설립</li>
+                        <li>1989년: 환경 친화적 기술 도입</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-year">1990년대</div>
+                <div class="timeline-content">
+                    <h3>글로벌 진출</h3>
+                    <p>아시아 시장을 중심으로 글로벌 경쟁력을 확보했습니다.</p>
+                    <ul>
+                        <li>1992년: 중국 진출</li>
+                        <li>1995년: 동남아시아 진출</li>
+                        <li>1997년: 미국 연구소 설립</li>
+                        <li>1999년: 유럽 진출</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-year">2000년대</div>
+                <div class="timeline-content">
+                    <h3>혁신과 변화</h3>
+                    <p>디지털 전환과 지속가능한 경영으로의 전환을 이루었습니다.</p>
+                    <ul>
+                        <li>2001년: 디지털 전환 시작</li>
+                        <li>2004년: 친환경 기술 개발</li>
+                        <li>2007년: 지속가능 경영 선언</li>
+                        <li>2009년: ESG 경영 체계 구축</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-year">2010년대</div>
+                <div class="timeline-content">
+                    <h3>미래 준비</h3>
+                    <p>4차 산업혁명과 새로운 기술에 대한 투자를 확대했습니다.</p>
+                    <ul>
+                        <li>2012년: 스마트 팩토리 구축</li>
+                        <li>2015년: AI 연구센터 설립</li>
+                        <li>2017년: 바이오 기술 투자</li>
+                        <li>2019년: 50주년 기념</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-year">2020년대</div>
+                <div class="timeline-content">
+                    <h3>새로운 도약</h3>
+                    <p>포스트 코로나 시대의 새로운 성장 동력을 확보하고 있습니다.</p>
+                    <ul>
+                        <li>2021년: 탄소 중립 선언</li>
+                        <li>2022년: 신재생 에너지 투자</li>
+                        <li>2023년: 디지털 트윈 기술 도입</li>
+                        <li>2024년: 미래 혁신 로드맵 발표</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+    <title>ESG - 자이언트SK</title>    
+    <meta name="title" content="ESG - 자이언트SK" />
+    <meta name="description" content="자이언트SK의 환경, 사회, 지배구조(ESG) 경영 철학과 실천 방안을 소개합니다." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.skchemicals.com/" />
+    <meta property="og:title" content="ESG - 자이언트SK" />
+    <meta property="og:description" content="자이언트SK의 환경, 사회, 지배구조(ESG) 경영 철학과 실천 방안을 소개합니다." />
+    <meta property="og:image" content="/asset/images/common/header-logo.png" />
+    <link rel="shortcut icon" type="image/png" href="/asset/images/favicon_32x32.png" sizes="32x32" />
+    <style>
+        /* 기본 폰트 설정 */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; line-height: 1.5em; }
+        html, body { width: 100%; height: 100%; margin: 0; padding: 0; font-size: 16px; color: #333; -webkit-text-size-adjust: 100%; font-weight: 400; }
+
+        /* 헤더 스타일 - 전문적인 회사 홈페이지 스타일 */
+        #header {
+            height: 100px !important;
+            width: 100% !important;
+            position: fixed !important;
+            top: 0 !important;
+            left: 0 !important;
+            right: 0 !important;
+            background: #fff !important;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+            z-index: 1000 !important;
+            border-bottom: 1px solid #e5e5e5 !important;
+        }
+        #header .h1 {
+            width: 100px !important;
+            position: absolute !important;
+            left: 30px !important;
+            top: 50% !important;
+            transform: translateY(-50%) !important;
+        }
+        #header .h1 a img { width: 100%; height: auto; }
+
+        /* 메인 메뉴 스타일 - 전문적이고 깔끔하게 */
+        .header-menu {
+            display: flex !important;
+            justify-content: center !important;
+            align-items: center !important;
+            height: 100% !important;
+            position: absolute !important;
+            left: 50% !important;
+            transform: translateX(-50%) !important;
+            gap: 0 25px !important;
+            padding: 15px 0 !important;
+            width: auto !important;
+        }
+        .header-menu li {
+            margin: 0 !important;
+            position: relative !important;
+            white-space: nowrap !important;
+            flex-shrink: 0 !important;
+        }
+        .header-menu li a {
+            color: #333 !important;
+            text-decoration: none !important;
+            font-size: 15px !important;
+            font-weight: 500 !important;
+            padding: 15px 12px !important;
+            transition: color 0.3s !important;
+            position: relative !important;
+            display: block !important;
+            cursor: pointer !important;
+            white-space: nowrap !important;
+        }
+        .header-menu li a:hover {
+            color: #0066cc !important;
+        }
+
+        /* 언어 선택 스타일 */
+        .lang {
+            position: absolute !important;
+            right: 30px !important;
+            top: 50% !important;
+            transform: translateY(-50%) !important;
+        }
+        .lang a {
+            color: #333 !important;
+            text-decoration: none !important;
+            font-size: 14px !important;
+            padding: 8px 12px !important;
+            border: 1px solid #ddd !important;
+            border-radius: 4px !important;
+            transition: background-color 0.2s !important;
+        }
+        .lang a:hover {
+            background-color: #f8f9fa !important;
+        }
+
+        /* 서브 비주얼 스타일 */
+        .sub-visual {
+            height: 300px;
+            background: linear-gradient(135deg, #2c5aa0 0%, #1e3a8a 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 100px;
+            color: white;
+        }
+        .sub-visual h2 {
+            font-size: 42px;
+            font-weight: 300;
+            text-align: center;
+        }
+
+        /* 컨텐츠 스타일 */
+        .content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .esg-section {
+            margin-bottom: 60px;
+        }
+
+        .esg-section h3 {
+            font-size: 32px;
+            color: #2c5aa0;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .esg-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .esg-card {
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .esg-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .esg-icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        .esg-card h4 {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .esg-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .esg-list {
+            text-align: left;
+            margin-top: 20px;
+        }
+
+        .esg-list ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .esg-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f0f0f0;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        .esg-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #2c5aa0;
+            font-weight: bold;
+        }
+
+        /* 반응형 */
+        @media (max-width: 768px) {
+            .header-menu {
+                gap: 0 15px !important;
+            }
+            .header-menu li a {
+                font-size: 14px !important;
+                padding: 12px 8px !important;
+            }
+            .sub-visual h2 {
+                font-size: 32px;
+            }
+            .esg-grid {
+                grid-template-columns: 1fr;
+            }
+            .content {
+                padding: 60px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header" class="">
+        <h1 class="h1"><a href="/"><img src="./asset/images/common/header-logo.png" alt="자이언트SK"></a></h1>
+        <ul class="header-menu">
+            <li><a href="/about.html">회사소개</a></li>
+            <li><a href="/business.html">사업소개</a></li>
+            <li><a href="/ir.html">투자정보</a></li>
+            <li><a href="/prcenter.html">PR센터</a></li>
+            <li><a href="/contact.html">Contact Us</a></li>
+        </ul>
+        <div class="lang">
+            <h2 class="hidden">언어선택</h2>
+            <a href="/en">ENG</a>
+        </div>
+    </header>
+
+    <div class="sub-visual">
+        <h2>ESG 경영</h2>
+    </div>
+
+    <div class="content">
+        <div class="esg-section">
+            <h3>환경(Environment)</h3>
+            <div class="esg-grid">
+                <div class="esg-card">
+                    <div class="esg-icon">🌱</div>
+                    <h4>친환경 기술 개발</h4>
+                    <p>지속가능한 미래를 위한 혁신적인 친환경 화학 기술을 연구 개발합니다.</p>
+                    <div class="esg-list">
+                        <ul>
+                            <li>탄소 중립 기술 개발</li>
+                            <li>재생 가능 에너지 활용</li>
+                            <li>순환경제 모델 구축</li>
+                            <li>친환경 소재 개발</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="esg-card">
+                    <div class="esg-icon">♻️</div>
+                    <h4>환경 보호</h4>
+                    <p>환경에 미치는 영향을 최소화하고 지속가능한 생산 체계를 구축합니다.</p>
+                    <div class="esg-list">
+                        <ul>
+                            <li>배출량 감축 프로그램</li>
+                            <li>폐기물 재활용 시스템</li>
+                            <li>물 사용 효율성 개선</li>
+                            <li>생태계 보전 활동</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="esg-section">
+            <h3>사회(Social)</h3>
+            <div class="esg-grid">
+                <div class="esg-card">
+                    <div class="esg-icon">👥</div>
+                    <h4>인재 양성</h4>
+                    <p>모든 구성원의 성장과 발전을 지원하며, 다양성과 포용성을 존중합니다.</p>
+                    <div class="esg-list">
+                        <ul>
+                            <li>직원 교육 프로그램</li>
+                            <li>다양성 채용 정책</li>
+                            <li>워라밸 지원 체계</li>
+                            <li>리더십 개발 과정</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="esg-card">
+                    <div class="esg-icon">🤝</div>
+                    <h4>사회공헌</h4>
+                    <p>지역사회와 함께 성장하며, 사회적 가치 창출에 기여합니다.</p>
+                    <div class="esg-list">
+                        <ul>
+                            <li>지역사회 발전 지원</li>
+                            <li>교육 인프라 구축</li>
+                            <li>사회적 약자 지원</li>
+                            <li>문화 예술 후원</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="esg-section">
+            <h3>지배구조(Governance)</h3>
+            <div class="esg-grid">
+                <div class="esg-card">
+                    <div class="esg-icon">⚖️</div>
+                    <h4>투명한 경영</h4>
+                    <p>윤리적이고 투명한 경영을 통해 모든 이해관계자와 신뢰를 구축합니다.</p>
+                    <div class="esg-list">
+                        <ul>
+                            <li>투명한 정보 공개</li>
+                            <li>윤리 경영 체계</li>
+                            <li>리스크 관리 시스템</li>
+                            <li>컴플라이언스 강화</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="esg-card">
+                    <div class="esg-icon">🎯</div>
+                    <h4>지속가능성</h4>
+                    <p>장기적 관점에서 지속가능한 성장과 발전을 추구합니다.</p>
+                    <div class="esg-list">
+                        <ul>
+                            <li>ESG 목표 설정</li>
+                            <li>성과 측정 체계</li>
+                            <li>지속가능성 보고서</li>
+                            <li>이해관계자 소통</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
